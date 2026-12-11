@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T19:39:59Z",
+  "title": "Design System: Sagar Patidar Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "stock": {
+        "role": "neutral",
+        "displayName": "Unvarnished Cream",
+        "canonical": "oklch(93.7% 0.026 90)",
+        "tonalRamp": [
+          "#0f0b01",
+          "#2b2617",
+          "#484232",
+          "#696352",
+          "#8c8675",
+          "#aea795",
+          "#d1cab8",
+          "#f5eedb"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Machine Black",
+        "canonical": "oklch(18.4% 0.005 67)",
+        "tonalRamp": [
+          "#0d0b09",
+          "#282624",
+          "#44423f",
+          "#656360",
+          "#888683",
+          "#aaa7a4",
+          "#cdcac7",
+          "#f1eeeb"
+        ]
+      },
+      "red": {
+        "role": "primary",
+        "displayName": "Mechanical Red",
+        "canonical": "oklch(53.8% 0.202 29)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4f0101",
+          "#7f0a07",
+          "#bb0608",
+          "#e74336",
+          "#fe7a6a",
+          "#fdb6ab",
+          "#ffe9e5"
+        ]
+      },
+      "red-bright": {
+        "role": "primary",
+        "displayName": "Mechanical Red, Bright",
+        "canonical": "oklch(61.3% 0.213 28)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4f0102",
+          "#7f0a09",
+          "#bb070b",
+          "#eb3c31",
+          "#fe7a6a",
+          "#fdb6ac",
+          "#ffe9e5"
+        ]
+      },
+      "red-deep": {
+        "role": "primary",
+        "displayName": "Mechanical Red, Deep",
+        "canonical": "oklch(47.0% 0.178 29)",
+        "tonalRamp": [
+          "#1f0000",
+          "#4e0302",
+          "#810404",
+          "#b3261d",
+          "#dd5042",
+          "#fc7b6b",
+          "#feb6aa",
+          "#fee9e5"
+        ]
+      },
+      "alu": {
+        "role": "neutral",
+        "displayName": "Aluminum",
+        "canonical": "oklch(79.6% 0.005 229)",
+        "tonalRamp": [
+          "#090c0d",
+          "#242728",
+          "#404345",
+          "#606466",
+          "#838789",
+          "#a4a8aa",
+          "#c7cbcd",
+          "#ebeff1"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Second Ink On Cream",
+        "canonical": "oklch(36.8% 0.019 77)",
+        "tonalRamp": [
+          "#100a04",
+          "#2c251c",
+          "#484137",
+          "#6a6257",
+          "#8d857a",
+          "#afa69b",
+          "#d2c9bd",
+          "#f6ede1"
+        ]
+      },
+      "stock-dim": {
+        "role": "neutral",
+        "displayName": "Second Ink On Black",
+        "canonical": "oklch(82.8% 0.032 88)",
+        "tonalRamp": [
+          "#110a00",
+          "#2d2614",
+          "#49422f",
+          "#6b634f",
+          "#8e8571",
+          "#b0a792",
+          "#d3cab4",
+          "#f7eed7"
+        ]
+      },
+      "paper-on-red": {
+        "role": "neutral",
+        "displayName": "Paper On Red",
+        "canonical": "oklch(96.2% 0.021 89)",
+        "tonalRamp": [
+          "#0f0b03",
+          "#2b261b",
+          "#474236",
+          "#686356",
+          "#8b8678",
+          "#ada799",
+          "#d0cabc",
+          "#f4eedf"
+        ]
+      },
+      "blush-on-red": {
+        "role": "neutral",
+        "displayName": "Second Ink On Red",
+        "canonical": "oklch(93.9% 0.027 50)",
+        "tonalRamp": [
+          "#140803",
+          "#32231a",
+          "#4f3e36",
+          "#715f56",
+          "#958278",
+          "#b7a399",
+          "#dac6bb",
+          "#ffeadf"
+        ]
+      },
+      "paper-on-accent": {
+        "role": "neutral",
+        "displayName": "Paper On Accent",
+        "canonical": "oklch(95.6% 0.022 90)",
+        "tonalRamp": [
+          "#0f0b02",
+          "#2b261a",
+          "#474235",
+          "#686355",
+          "#8b8677",
+          "#ada798",
+          "#d0cabb",
+          "#f4eede"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Second Ink On Aluminum",
+        "canonical": "oklch(29.5% 0.006 237)",
+        "tonalRamp": [
+          "#090c0d",
+          "#242729",
+          "#404345",
+          "#606466",
+          "#838789",
+          "#a4a8ab",
+          "#c7cbce",
+          "#ebeff2"
+        ]
+      },
+      "under-sheet": {
+        "role": "neutral",
+        "displayName": "Under-Sheet",
+        "canonical": "oklch(14.6% 0.003 69)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#272625",
+          "#434241",
+          "#646361",
+          "#878684",
+          "#a9a7a6",
+          "#cccac8",
+          "#f0eeec"
+        ]
+      },
+      "wood-side": {
+        "role": "neutral",
+        "displayName": "Bare Wood",
+        "canonical": "oklch(63.0% 0.083 73)",
+        "tonalRamp": [
+          "#130900",
+          "#372102",
+          "#5c3a03",
+          "#805b27",
+          "#a57e4b",
+          "#c8a06c",
+          "#ecc38e",
+          "#ffebd3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display (wood type)",
+        "purpose": "The name, shouts and case titles. No fixed size: each line is fitted to its container width (caps from 112px to 460px) and its width axis is chosen by line length, 50 to 150."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Project figures with a label caption. One per case study may lead the spread, container-sized up to 16rem, in the accent."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Index row titles, service names and proof slip titles; width 62 to 100, widening to 112 or 125 on hover."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Lever words; chips and binding words are the small controls at weight 800. Width is the state: 100 at rest, 150 on hover (130 for the lead lever)."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The opening paragraph of a spread, 26 to 34em wide."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Lists and detail text, measures held to 34ch to 34em."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Captions under numerals, record lines, stack lines, folios and the colophon. Captions data; never a kicker over a title."
+      }
+    },
+    "shadows": [
+      {
+        "name": "binding",
+        "value": "8px 0 22px -6px rgba(0, 0, 0, 0.5)",
+        "purpose": "The fixed binding rail over the page."
+      },
+      {
+        "name": "binding-bar",
+        "value": "0 8px 22px -6px rgba(0, 0, 0, 0.5)",
+        "purpose": "The same shadow when the binding is a top bar at 820px and below."
+      },
+      {
+        "name": "slip-rest",
+        "value": "0 12px 22px -8px rgba(0, 0, 0, 0.6), 0 2px 4px rgba(0, 0, 0, 0.35)",
+        "purpose": "A proof slip lying loose on the page."
+      },
+      {
+        "name": "slip-lifted",
+        "value": "0 24px 34px -10px rgba(0, 0, 0, 0.65), 0 3px 6px rgba(0, 0, 0, 0.35)",
+        "purpose": "The slip picked up on hover."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Settling after an impact: width changes, the ring, row open, slip lift."
+      },
+      {
+        "name": "ease-in",
+        "value": "cubic-bezier(0.5, 0, 0.9, 0.4)",
+        "purpose": "Accelerating into an impact: the first leg of the page slam and type slam."
+      },
+      {
+        "name": "page-slam",
+        "value": "0.66s; rotateY(-15deg) to 0 at 58%, -1.1deg at 70%, 0; hinge on the left edge, perspective 2400px",
+        "purpose": "A spread below the fold swings flat once, when it is 22% into the viewport."
+      },
+      {
+        "name": "type-slam",
+        "value": "0.5s, delay 0.34s + 80ms per line; from translateY(-0.2em) scale(1.2) rotate(-2.5deg) weight 300 to weight 900 at 62%, scale(0.985) at 76%, rest",
+        "purpose": "Display lines drop in after the page lands."
+      },
+      {
+        "name": "lever-stretch",
+        "value": "font-stretch 0.26s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "A lever word sets wider on hover: 100 to 150, or to 130 for the lead lever."
+      },
+      {
+        "name": "lever-strike",
+        "value": "transform 0.04s; scale(1.14) rotate(-2deg), fill inverts",
+        "purpose": "The press itself: the word becomes a solid block and jumps."
+      },
+      {
+        "name": "ring",
+        "value": "0.62s cubic-bezier(0.16, 1, 0.3, 1); scale 0.32 to 1.12, opacity 1 to 0",
+        "purpose": "The 3px printed shockwave ring replayed on every press."
+      },
+      {
+        "name": "state-flip",
+        "value": "0.08s to 0.1s linear",
+        "purpose": "Background and text colour changes on levers (0.08s), chips, rows and binding words (0.1s)."
+      },
+      {
+        "name": "row-open",
+        "value": "height 0.34s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "An index row opening and closing."
+      },
+      {
+        "name": "slip-lift",
+        "value": "transform, box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "A proof slip straightening and lifting on hover."
+      },
+      {
+        "name": "scroll-lerp",
+        "value": "0.12",
+        "purpose": "Smooth-scroll interpolation; switched off under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "hero-steep",
+        "value": "720px"
+      },
+      {
+        "name": "binding-bar",
+        "value": "820px"
+      },
+      {
+        "name": "single-column",
+        "value": "900px"
+      },
+      {
+        "name": "spread-grid",
+        "value": "980px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Lever",
+      "kind": "button",
+      "refersTo": "lever",
+      "description": "A control is a word in wood type standing on a printed rule. It sets wider on hover; pressed, it inverts into a solid block, jumps, and throws a printed ring (the build replays the ring on pointer down, Enter and Space).",
+      "html": "<a class=\"ds-lever\" href=\"#\">GitHub</a>",
+      "css": ".ds-lever { position: relative; display: inline-flex; align-items: center; min-height: 48px; padding: 0.14em 0.1em 0.3em; border: 0; background: none; box-shadow: inset 0 -0.13em 0 0 currentColor; color: var(--ink, #141210); font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-size: clamp(1.3rem, 1.75vw, 1.7rem); font-weight: 900; font-stretch: 100%; letter-spacing: 0.005em; line-height: 0.9; text-decoration: none; text-transform: uppercase; white-space: nowrap; cursor: pointer; transition: font-stretch 0.26s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.08s linear, color 0.08s linear, transform 0.14s cubic-bezier(0.16, 1, 0.3, 1); } @media (hover: hover) { .ds-lever:hover { font-stretch: 150%; } } .ds-lever:active { background: var(--ink, #141210); box-shadow: none; color: var(--stock, #f1ead7); transform: scale(1.14) rotate(-2deg); transition-duration: 0.04s; } .ds-lever:focus-visible { outline: 3px solid var(--red, #c9211a); outline-offset: 4px; } .ds-lever::after { content: ''; position: absolute; left: 50%; top: 50%; width: max(112%, 5.5em); aspect-ratio: 1; border: 3px solid var(--ink, #141210); border-radius: 50%; opacity: 0; transform: translate(-50%, -50%) scale(0.3); pointer-events: none; } .ds-lever:active::after { animation: ds-lever-ring 0.62s cubic-bezier(0.16, 1, 0.3, 1); } @keyframes ds-lever-ring { 0% { opacity: 1; transform: translate(-50%, -50%) scale(0.32); } 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.12); } } @media (prefers-reduced-motion: reduce) { .ds-lever, .ds-lever::after { transition: none; animation: none; } }"
+    },
+    {
+      "name": "Lead Lever",
+      "kind": "button",
+      "refersTo": "lever-lead",
+      "description": "The one main action on a spread: the same lever in the stock's accent at a larger size.",
+      "html": "<a class=\"ds-lever-lead\" href=\"#\">Start a project</a>",
+      "css": ".ds-lever-lead { position: relative; display: inline-flex; align-items: center; min-height: 48px; padding: 0.14em 0.1em 0.3em; border: 0; background: none; box-shadow: inset 0 -0.13em 0 0 currentColor; color: var(--red, #c9211a); font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-size: clamp(1.9rem, 2.9vw, 2.9rem); font-weight: 900; font-stretch: 100%; letter-spacing: 0.005em; line-height: 0.9; text-decoration: none; text-transform: uppercase; white-space: nowrap; cursor: pointer; transition: font-stretch 0.26s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.08s linear, color 0.08s linear, transform 0.14s cubic-bezier(0.16, 1, 0.3, 1); } @media (hover: hover) { .ds-lever-lead:hover { font-stretch: 130%; } } .ds-lever-lead:active { background: var(--ink, #141210); box-shadow: none; color: var(--stock, #f1ead7); transform: scale(1.14) rotate(-2deg); transition-duration: 0.04s; } .ds-lever-lead:focus-visible { outline: 3px solid var(--red, #c9211a); outline-offset: 4px; } .ds-lever-lead::after { content: ''; position: absolute; left: 50%; top: 50%; width: max(112%, 5.5em); aspect-ratio: 1; border: 3px solid var(--ink, #141210); border-radius: 50%; opacity: 0; transform: translate(-50%, -50%) scale(0.3); pointer-events: none; } .ds-lever-lead:active::after { animation: ds-lever-lead-ring 0.62s cubic-bezier(0.16, 1, 0.3, 1); } @keyframes ds-lever-lead-ring { 0% { opacity: 1; transform: translate(-50%, -50%) scale(0.32); } 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.12); } } @media (prefers-reduced-motion: reduce) { .ds-lever-lead, .ds-lever-lead::after { transition: none; animation: none; } }"
+    },
+    {
+      "name": "Lead Lever On Red Stock",
+      "kind": "button",
+      "refersTo": "lever-lead",
+      "description": "On red stock the lead lever is lettered in the stock's paper instead of the ink accent, and inverts to paper with red lettering when pressed.",
+      "html": "<div class=\"ds-lever-red-stage\"><a class=\"ds-lever-red\" href=\"#\">hello@example.com</a></div>",
+      "css": ".ds-lever-red-stage { padding: 40px 32px; background-color: var(--red, #c9211a); background-image: var(--grain-dark, none); } .ds-lever-red { position: relative; display: inline-flex; align-items: center; min-height: 48px; padding: 0.14em 0.1em 0.3em; border: 0; background: none; box-shadow: inset 0 -0.13em 0 0 currentColor; color: #f8f2e3; font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-size: clamp(1.9rem, 2.9vw, 2.9rem); font-weight: 900; font-stretch: 100%; letter-spacing: 0.005em; line-height: 0.9; text-decoration: none; text-transform: uppercase; white-space: nowrap; cursor: pointer; transition: font-stretch 0.26s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.08s linear, color 0.08s linear, transform 0.14s cubic-bezier(0.16, 1, 0.3, 1); } @media (hover: hover) { .ds-lever-red:hover { font-stretch: 130%; } } .ds-lever-red:active { background: #f8f2e3; box-shadow: none; color: var(--red, #c9211a); transform: scale(1.14) rotate(-2deg); transition-duration: 0.04s; } .ds-lever-red:focus-visible { outline: 3px solid var(--ink, #141210); outline-offset: 4px; } .ds-lever-red::after { content: ''; position: absolute; left: 50%; top: 50%; width: max(112%, 5.5em); aspect-ratio: 1; border: 3px solid #f8f2e3; border-radius: 50%; opacity: 0; transform: translate(-50%, -50%) scale(0.3); pointer-events: none; } .ds-lever-red:active::after { animation: ds-lever-red-ring 0.62s cubic-bezier(0.16, 1, 0.3, 1); } @keyframes ds-lever-red-ring { 0% { opacity: 1; transform: translate(-50%, -50%) scale(0.32); } 100% { opacity: 0; transform: translate(-50%, -50%) scale(1.12); } } @media (prefers-reduced-motion: reduce) { .ds-lever-red, .ds-lever-red::after { transition: none; animation: none; } }"
+    },
+    {
+      "name": "Filter Chips",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Industry filters above the index: square outlined words with a small count. Hover fills with ink; the pressed chip fills with the accent.",
+      "html": "<div class=\"ds-chips\" role=\"group\" aria-label=\"Filter by industry\"><button type=\"button\" class=\"ds-chip\" aria-pressed=\"true\">All<span class=\"ds-chip__n\">31</span></button><button type=\"button\" class=\"ds-chip\" aria-pressed=\"false\">Manufacturing<span class=\"ds-chip__n\">6</span></button><button type=\"button\" class=\"ds-chip\" aria-pressed=\"false\">Healthcare<span class=\"ds-chip__n\">5</span></button></div>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 8px; } .ds-chip { display: inline-flex; align-items: center; gap: 0.55em; min-height: 44px; padding: 0.5em 0.8em 0.44em; border: 0; background: transparent; box-shadow: inset 0 0 0 2px var(--ink, #141210); color: var(--ink, #141210); font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-size: 0.95rem; font-stretch: 88%; font-weight: 800; letter-spacing: 0.02em; line-height: 1; text-transform: uppercase; cursor: pointer; transition: background-color 0.1s linear, color 0.1s linear, transform 0.14s cubic-bezier(0.16, 1, 0.3, 1); } .ds-chip__n { color: #453e34; font-family: var(--font-body, 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif); font-size: 0.78rem; font-variant-numeric: tabular-nums; font-weight: 700; } .ds-chip:hover { background: var(--ink, #141210); color: var(--stock, #f1ead7); } .ds-chip:hover .ds-chip__n { color: inherit; } .ds-chip:active { transform: scale(1.06) rotate(-1deg); } .ds-chip:focus-visible { outline: 3px solid var(--red, #c9211a); outline-offset: 4px; } .ds-chip[aria-pressed='true'] { background: var(--red, #c9211a); box-shadow: none; color: #f6f0e0; } .ds-chip[aria-pressed='true'] .ds-chip__n { color: inherit; } @media (prefers-reduced-motion: reduce) { .ds-chip { transition: none; } }"
+    },
+    {
+      "name": "Binding",
+      "kind": "nav",
+      "refersTo": "binding",
+      "description": "The bound edge of the book: a fixed ink rail with a bolt at each end, the name and the section words set vertically. Shown with the printed hex fallback; the build renders the bolts in 3D.",
+      "html": "<header class=\"ds-binding\"><a class=\"ds-binding__name\" href=\"#\">Sagar Patidar</a><nav class=\"ds-binding__nav\" aria-label=\"Sections\"><a class=\"ds-binding__link\" href=\"#\" aria-current=\"true\">Work</a><a class=\"ds-binding__link\" href=\"#\">Index</a><a class=\"ds-binding__link\" href=\"#\">Proofs</a><a class=\"ds-binding__link\" href=\"#\">Write</a></nav></header>",
+      "css": ".ds-binding { position: relative; display: flex; flex-direction: column; align-items: center; width: 92px; height: 700px; padding: 108px 0; background-color: var(--ink, #141210); background-image: var(--grain-light, none); color: #f1ead7; box-shadow: 8px 0 22px -6px rgba(0, 0, 0, 0.5); } .ds-binding::before, .ds-binding::after { content: ''; position: absolute; left: 50%; width: 44px; height: 44px; margin-left: -22px; background: radial-gradient(circle, #141210 0 20%, #f1ead7 20% 27%, #b9bdbf 27%); clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0 50%); } .ds-binding::before { top: 36px; } .ds-binding::after { bottom: 36px; } .ds-binding__name, .ds-binding__link { display: grid; place-items: center; min-width: 48px; writing-mode: vertical-rl; font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-weight: 800; line-height: 1; text-decoration: none; text-transform: uppercase; white-space: nowrap; } .ds-binding__name { padding: 12px 0; color: inherit; font-size: 1.02rem; font-stretch: 70%; letter-spacing: 0.05em; } .ds-binding__nav { display: flex; flex-direction: column; align-items: center; margin-top: auto; } .ds-binding__link { padding: 14px 0; color: #cfc6b0; font-size: 1.05rem; font-stretch: 100%; letter-spacing: -0.012em; transition: font-stretch 0.24s cubic-bezier(0.16, 1, 0.3, 1), color 0.1s linear; } .ds-binding__link:hover { color: #f1ead7; font-stretch: 150%; } .ds-binding__link[aria-current] { color: var(--red-bright, #e8392f); font-stretch: 132%; } .ds-binding__link[aria-current]:hover { color: var(--red-bright, #e8392f); } .ds-binding__name:focus-visible, .ds-binding__link:focus-visible { outline: 3px solid var(--red-bright, #e8392f); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-binding__link { transition: none; } }"
+    },
+    {
+      "name": "Index Row",
+      "kind": "custom",
+      "refersTo": "index-row",
+      "description": "One line of the project ledger. The head inverts to ink and the title widens on hover or when open; the plus closes to a minus. In the build the row then opens by height into summary, dash list, figures, the stack line and a sector and year label.",
+      "html": "<ol class=\"ds-index\"><li class=\"ds-row\"><button type=\"button\" class=\"ds-row__head\" aria-expanded=\"false\"><span class=\"ds-row__title\">Costing and enquiry workflow</span><span class=\"ds-row__client\">Pharmaceutical manufacturer</span><span class=\"ds-row__kind\">Workflow system</span><span class=\"ds-row__status\" data-status=\"Launch-ready\">Launch-ready</span><span class=\"ds-row__mark\" aria-hidden=\"true\"></span></button></li><li class=\"ds-row\"><button type=\"button\" class=\"ds-row__head\" aria-expanded=\"false\"><span class=\"ds-row__title\">Lead-to-order system</span><span class=\"ds-row__client\">Pharmaceutical manufacturer</span><span class=\"ds-row__kind\">Business system</span><span class=\"ds-row__status\" data-status=\"In build\">In build</span><span class=\"ds-row__mark\" aria-hidden=\"true\"></span></button></li></ol>",
+      "css": ".ds-index { margin: 0; padding: 0; list-style: none; border-top: 4px solid rgba(20, 18, 16, 0.9); color: var(--ink, #141210); } .ds-row { border-bottom: 2px solid rgba(20, 18, 16, 0.9); } .ds-row__head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3.2fr) minmax(0, 2.6fr) minmax(0, 1.9fr) 20px; align-items: baseline; gap: 4px 20px; width: 100%; padding: 16px 12px 14px; border: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; transition: background-color 0.1s linear, color 0.1s linear; } .ds-row__title { font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-size: clamp(1.3rem, 2vw, 1.85rem); font-weight: 800; font-stretch: 82%; letter-spacing: -0.012em; line-height: 0.95; text-transform: uppercase; transition: font-stretch 0.26s cubic-bezier(0.16, 1, 0.3, 1); } .ds-row__client, .ds-row__kind { color: #453e34; font-family: var(--font-body, 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif); font-size: 0.98rem; line-height: 1.3; } .ds-row__status { font-family: var(--font-body, 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif); font-size: 0.8125rem; font-stretch: 84%; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; } .ds-row__status { display: inline-flex; align-items: center; gap: 0.55em; white-space: nowrap; } .ds-row__status::before { content: ''; flex: none; width: 0.72em; height: 0.72em; background: currentColor; } .ds-row__status[data-status='Live']::before { background: var(--red, #c9211a); } .ds-row__status[data-status='Rolling out']::before { background: linear-gradient(90deg, currentColor 50%, transparent 50%); box-shadow: inset 0 0 0 2px currentColor; } .ds-row__status[data-status='In build']::before, .ds-row__status[data-status='Prototype']::before { background: transparent; box-shadow: inset 0 0 0 2px currentColor; } .ds-row__mark { position: relative; align-self: center; width: 18px; height: 18px; } .ds-row__mark::before, .ds-row__mark::after { content: ''; position: absolute; inset: 50% 0 auto; height: 3px; margin-top: -1.5px; background: currentColor; transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1); } .ds-row__mark::after { transform: rotate(90deg); } .ds-row__head:hover, .ds-row__head[aria-expanded='true'] { background: var(--ink, #141210); color: var(--stock, #f1ead7); } .ds-row__head:hover .ds-row__title, .ds-row__head[aria-expanded='true'] .ds-row__title { font-stretch: 112%; } .ds-row__head:hover .ds-row__client, .ds-row__head:hover .ds-row__kind, .ds-row__head[aria-expanded='true'] .ds-row__client, .ds-row__head[aria-expanded='true'] .ds-row__kind { color: inherit; } .ds-row__head[aria-expanded='true'] .ds-row__mark::after { transform: rotate(0deg); } .ds-row__head:focus-visible { outline: 3px solid var(--red, #c9211a); outline-offset: -3px; } @media (prefers-reduced-motion: reduce) { .ds-row__title, .ds-row__mark::before, .ds-row__mark::after { transition: none; } }"
+    },
+    {
+      "name": "Proof Slip",
+      "kind": "card",
+      "refersTo": "slip",
+      "description": "The only card in the system: a loose piece of cream stock lying at an angle on an ink spread, for prototypes and experiments. It straightens and lifts on hover.",
+      "html": "<div class=\"ds-slip-stage\"><article class=\"ds-slip\"><h3 class=\"ds-slip__title\">Voice to medical record</h3><p class=\"ds-slip__summary\">Streams a doctor-patient conversation to medical transcription, then structures it into clinical data with schema validation.</p><div class=\"ds-slip__foot\"><p class=\"ds-slip__meta\"><span class=\"ds-slip__status\" data-status=\"Prototype\">Prototype</span><span>2026</span></p><ul class=\"ds-slip__stack\" aria-label=\"Built with\"><li>FastAPI</li><li>AWS Transcribe Medical</li><li>OpenAI</li><li>React</li></ul></div></article></div>",
+      "css": ".ds-slip-stage { padding: 40px 36px; background-color: var(--ink, #141210); background-image: var(--grain-light, none); } .ds-slip { max-width: 400px; margin: 0; padding: 22px 22px 20px; background-color: var(--stock, #f1ead7); background-image: var(--grain-dark, none); color: var(--ink, #141210); box-shadow: 0 12px 22px -8px rgba(0, 0, 0, 0.6), 0 2px 4px rgba(0, 0, 0, 0.35); transform: rotate(-3deg); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1); } .ds-slip:hover { box-shadow: 0 24px 34px -10px rgba(0, 0, 0, 0.65), 0 3px 6px rgba(0, 0, 0, 0.35); transform: rotate(0deg) translateY(-6px) scale(1.015); } .ds-slip__foot { display: grid; gap: 8px; padding-top: 12px; border-top: 2px solid rgba(20, 18, 16, 0.9); } .ds-slip__meta { display: flex; justify-content: space-between; gap: 12px; margin: 0; font-variant-numeric: tabular-nums; font-family: var(--font-body, 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif); font-size: 0.8125rem; font-weight: 700; font-stretch: 84%; letter-spacing: 0.09em; line-height: 1.25; text-transform: uppercase; } .ds-slip__status { display: inline-flex; align-items: center; gap: 0.55em; white-space: nowrap; } .ds-slip__status::before { content: ''; flex: none; width: 0.72em; height: 0.72em; background: currentColor; } .ds-slip__status[data-status='Live']::before { background: var(--red, #c9211a); } .ds-slip__status[data-status='Rolling out']::before { background: linear-gradient(90deg, currentColor 50%, transparent 50%); box-shadow: inset 0 0 0 2px currentColor; } .ds-slip__status[data-status='In build']::before, .ds-slip__status[data-status='Prototype']::before { background: transparent; box-shadow: inset 0 0 0 2px currentColor; } .ds-slip__title { margin: 0 0 10px; font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-size: 1.5rem; font-weight: 800; font-stretch: 84%; letter-spacing: -0.012em; line-height: 0.95; text-transform: uppercase; text-wrap: balance; } .ds-slip__summary { margin: 0 0 16px; font-family: var(--font-body, 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif); font-size: 1rem; line-height: 1.5; } .ds-slip__stack { display: flex; flex-wrap: wrap; gap: 4px 0.7em; margin: 0; padding: 0; list-style: none; color: #453e34; font-family: var(--font-body, 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif); font-size: 0.8125rem; font-weight: 700; font-stretch: 84%; letter-spacing: 0.09em; line-height: 1.25; text-transform: uppercase; } .ds-slip__stack li:not(:last-child)::after { content: '\\00b7'; margin-left: 0.7em; } @media (prefers-reduced-motion: reduce) { .ds-slip { transition: none; } }"
+    },
+    {
+      "name": "Figure",
+      "kind": "custom",
+      "description": "A number taken from a project, set as a wood-type numeral with a label caption beneath.",
+      "html": "<ul class=\"ds-figs\"><li class=\"ds-fig\"><span class=\"ds-fig__n\">439K</span><span class=\"ds-fig__l\">Rows in the warehouse pilot</span></li><li class=\"ds-fig\"><span class=\"ds-fig__n\">12</span><span class=\"ds-fig__l\">Golden cost-sheet tests</span></li></ul>",
+      "css": ".ds-figs { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 18px 34px; margin: 0; padding: 0; list-style: none; color: var(--ink, #141210); } .ds-fig { display: grid; gap: 6px; } .ds-fig__n { font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-size: clamp(2.6rem, 4.6vw, 4.5rem); font-weight: 900; font-stretch: 110%; font-variant-numeric: lining-nums; letter-spacing: -0.012em; line-height: 0.82; text-transform: uppercase; } .ds-fig__l { max-width: 15ch; color: #453e34; font-family: var(--font-body, 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif); font-size: 0.8125rem; font-weight: 700; font-stretch: 84%; letter-spacing: 0.09em; line-height: 1.25; text-transform: uppercase; }"
+    },
+    {
+      "name": "Ringed Lead Numeral",
+      "kind": "custom",
+      "description": "One figure per case study can lead the spread: container-sized, in the accent, struck inside a printed ring with a fainter outer echo. Shown on aluminum stock with the deep red.",
+      "html": "<div class=\"ds-ring-stage\"><p class=\"ds-ring\"><span class=\"ds-ring__n\">180K</span><span class=\"ds-ring__l\">Profiles searchable</span></p></div>",
+      "css": ".ds-ring-stage { padding: 48px 32px; background-color: var(--alu, #b9bdbf); background-image: var(--grain-dark, none); color: var(--ink, #141210); } .ds-ring { container-type: inline-size; position: relative; display: grid; gap: 10px; place-content: center; justify-items: center; width: min(100%, 440px); aspect-ratio: 1; margin: 0 auto; padding: 9%; border: 4px solid var(--ink, #141210); border-radius: 50%; text-align: center; transform: rotate(-6deg); } .ds-ring::after { content: ''; position: absolute; inset: -16px; border: 2px solid var(--ink, #141210); border-radius: 50%; opacity: 0.55; } .ds-ring__n { color: var(--red-deep, #a81812); font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-size: min(calc(104cqw / 4), 60cqw); font-weight: 900; font-stretch: 120%; letter-spacing: -0.012em; line-height: 0.8; text-transform: uppercase; } .ds-ring__l { color: #2a2d2f; font-family: var(--font-body, 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif); font-size: 0.8125rem; font-weight: 700; font-stretch: 84%; letter-spacing: 0.09em; line-height: 1.25; text-transform: uppercase; }"
+    },
+    {
+      "name": "Poster Title",
+      "kind": "custom",
+      "description": "Display wood type: two lines of different widths, each filling the measure, tilted and printed through the uneven-ink mask, one line in the accent. The build fits each line to its container in script; this snippet approximates the fit with container units.",
+      "html": "<div class=\"ds-poster-stage\"><h2 class=\"ds-poster\"><span class=\"ds-poster__line ds-poster__line--wide\">Spreadsheets out.</span><span class=\"ds-poster__line ds-poster__line--tight\">Systems in.</span></h2></div>",
+      "css": ".ds-poster-stage { container-type: inline-size; overflow: clip; padding: 9% 5% 12%; background-color: var(--ink, #141210); background-image: var(--grain-light, none); color: #f1ead7; } .ds-poster { margin: 0; transform: rotate(-4deg); transform-origin: left center; } .ds-poster__line { display: block; width: max-content; white-space: nowrap; font-family: var(--font-display, 'Anybody Variable', 'Arial Narrow', Arial, sans-serif); font-weight: 900; letter-spacing: -0.012em; line-height: 0.86; text-transform: uppercase; -webkit-mask-image: var(--ink-mask); mask-image: var(--ink-mask); -webkit-mask-size: 320px 320px; mask-size: 320px 320px; } .ds-poster__line--wide { font-size: 5.6cqw; font-stretch: 150%; } .ds-poster__line--tight { margin-top: 0.06em; color: var(--red-bright, #e8392f); font-size: 20cqw; font-stretch: 66%; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Bolted Book",
+    "overview": "The site is a machine-bound book in the Futurist tradition, not a website with sections. A fixed black binding carries two aluminum bolts and the section words; everything beside it is a stack of spreads. Each spread is printed on one stock, hinges on the binding and slams flat as it scrolls in, and its wood type lands a beat later. Type is the only imagery: there are no photographs, screenshots, illustrations or icon sets, and figures taken from the projects are set at display size.\n\nThe voice is loud, mechanical and exact. Display lines are fitted to their measure the way a poster compositor picks a size per line, tilted off the horizontal and printed with uneven ink. Under the noise, the reading layer is quiet and square: Archivo at a steady size, solid rules, tabular figures, strong contrast on every stock. Controls are not chrome. They are words in wood type that slam wider when touched and throw a printed shockwave ring when struck.\n\nThe system refuses the dark glass-card developer grid.",
+    "keyCharacteristics": [
+      "Four printed stocks (cream, ink, red, aluminum), one per spread, never the same twice running.",
+      "One accent hue, mechanical red, pressed at three strengths; ink takes over as the accent on red stock.",
+      "Wood type (Anybody, width axis 50 to 150) fitted line by line and set off-axis; Archivo for everything read at length.",
+      "Square corners and heavy solid rules, 2px at the lightest; the only curve is a full circle.",
+      "Words are the controls and width is the state.",
+      "Percussive motion: hinge, drop, small overshoot, stop. Everything lies still under reduced motion.",
+      "Two real 3D objects, the wood-type name and the bolts, each with a flat fallback."
+    ],
+    "rules": [
+      {
+        "name": "The One Stock Rule",
+        "body": "A spread is printed on exactly one stock, and no two adjacent spreads share one. Colour inside a spread comes only from that stock's five roles. A loose object (a proof slip) may carry its own stock.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Red Rule",
+        "body": "There is one accent hue. It changes strength to hold contrast (red on cream, bright on ink, deep on aluminum) and hands the job to ink on red stock. A second accent hue never appears.",
+        "section": "colors"
+      },
+      {
+        "name": "The Shout-Size Accent Rule",
+        "body": "Accent colours only ever print wood type, numerals, marks and control fills, never Archivo running text. On red and aluminum stock the accent sits at 3.3 and 4.0 to 1, so there it is display-size only.",
+        "section": "colors"
+      },
+      {
+        "name": "The Compositor Rule",
+        "body": "A display line is sized by its measure, never by a type scale, and its width is chosen by its length: up to 3 letters set at 150, up to 5 at 128, up to 8 at 100, up to 11 at 76, longer at 56. Neighbouring lines should differ in width.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Line In Accent Rule",
+        "body": "At most one line of a title prints in the accent: the shortest line of a case title, the second line of a shout.",
+        "section": "typography"
+      },
+      {
+        "name": "The Width Is State Rule",
+        "body": "Wood type changes state on the width axis, not with colour alone or weight: a lever goes 100 to 150 on hover (130 for the lead lever, so the big word never outgrows its row), a binding word to 150 (132 when current), a row title 82 to 112 when hovered or open. Weight stays fixed: 900 for display, numerals and levers, 800 for titles, chips and binding words.",
+        "section": "typography"
+      },
+      {
+        "name": "The Off-Axis Rule",
+        "body": "Every display block sits off the horizontal: 12 degrees for the name, 3 to 7 for titles, 90 for a spine title. A lead numeral counter-rotates against its title. Running text stays square to the page unless it rides on a loose object.",
+        "section": "layout"
+      },
+      {
+        "name": "The No Two Alike Rule",
+        "body": "Neighbouring spreads never share a composition, stock and tilt. Vary the arrangement before repeating one.",
+        "section": "layout"
+      },
+      {
+        "name": "The Loose Object Rule",
+        "body": "Only things physically separate from the page cast a shadow: the binding, the wood blocks, the slips. Printed things (type, levers, chips, rows, rules) never do.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hard Landing Rule",
+        "body": "Things arrive by hinge or by drop, accelerate in, overshoot slightly and stop. No single movement runs longer than 0.66s, and state colour flips in a tenth of a second or less.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square And Circle Rule",
+        "body": "Corners are never rounded. A shape is a square-cornered rectangle, a full circle, or the hexagon of a bolt.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do print each new spread on one stock and change stock from its neighbours.",
+      "Do read colour from the stock's five roles (ground, ink, second ink, accent, on accent) so a component works on all four stocks.",
+      "Do fit every display line to its measure and give neighbouring lines different widths.",
+      "Do tilt display blocks 3 to 7 degrees and keep running text square.",
+      "Do make a control a word in wood type that widens on hover, at least 44px tall, with the 3px accent focus outline. Give a spread one lead lever at most.",
+      "Do set project figures as numerals with a label caption, and let one lead a spread.",
+      "Do land motion hard: accelerate in, overshoot slightly, stop, and switch all of it off under reduced motion.",
+      "Do give every 3D object a flat fallback that keeps the same position and angle."
+    ],
+    "donts": [
+      "Don't build the dark glass-card developer grid: surfaces are opaque printed stock, never translucent or blurred panels.",
+      "Don't round the corner of a rectangle or draw a hairline; corners are square and rules are solid, never thinner than 2px.",
+      "Don't put a drop shadow on anything printed. Shadows belong to loose objects only.",
+      "Don't introduce a second accent hue or use the accent for running text.",
+      "Don't use pure white or pure black for a stock or for type.",
+      "Don't set display type at a fixed size from a scale, or repeat the same width on stacked lines.",
+      "Don't add icon sets, illustrations, screenshots or logos. Type, numerals, drawn marks and the two 3D objects are the imagery.",
+      "Don't use the label style as a kicker over a title. Labels caption data: a numeral, a record, a folio.",
+      "Don't print more than one line of a title in the accent."
+    ]
+  }
+}
